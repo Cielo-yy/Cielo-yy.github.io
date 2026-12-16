@@ -1,0 +1,1 @@
+{"name": "Nuestro Cielo", "short_name": "Nuestro Cielo", "start_url": "./", "display": "standalone", "background_color": "#0f1030", "theme_color": "#0f1030", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
